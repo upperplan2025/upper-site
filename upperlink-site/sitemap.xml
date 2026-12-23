@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  배포 도메인 자리표시자: https://upperlink.co.kr
+  실제 도메인으로 배포한 뒤 아래 <loc> 주소를 바꿔 주세요.
+  예) https://<아이디>.github.io/upperlink-site/ 또는 https://<프로젝트>.pages.dev/
+  단일 페이지 사이트이므로 URL은 하나만 등록합니다.
+-->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://upperlink.co.kr/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+  </url>
+</urlset>
