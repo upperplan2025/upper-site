@@ -1,0 +1,41 @@
+# 어퍼 & 어퍼링크 (Upper & Upperlink) 공동 공식 홈페이지 robots.txt
+# 배포 도메인을 바꾸면 아래 Sitemap 주소도 함께 바꿔 주세요.
+
+User-agent: *
+Allow: /
+
+# AI 검색·크롤러에도 사이트 전체를 허용합니다.
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: Yeti
+Allow: /
+
+Sitemap: https://upperplan2025.github.io/upper-site/sitemap.xml
